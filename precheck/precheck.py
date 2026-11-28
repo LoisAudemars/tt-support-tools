@@ -127,6 +127,7 @@ def klayout_sg13g2(gds: str):
         gds,
         "sg13g2",
         f"{PDK_ROOT}/{PDK_NAME}/libs.tech/klayout/tech/drc/ihp-sg13g2.drc",
+        extra_vars={"precheck_drc": "true"},
     )
 
 
